@@ -1,0 +1,68 @@
+# Python / Django
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.sqlite
+*.log
+.env
+venv/
+entorno/
+env/
+.env.local
+.env.production
+
+# Base de datos
+db.sqlite3
+*.db
+
+# Backend específico
+backend/__pycache__/
+backend/*/__pycache__/
+backend/*/migrations/*.py
+!backend/*/migrations/__init__.py
+
+# Credenciales y archivos sensibles
+**/settings_local.py
+**/.env
+**/secret_key.txt
+**/credentials.json
+
+# Frontend / React
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+
+# Certificados (si tienes)
+*.pem
+*.crt
+*.key
+certs/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
